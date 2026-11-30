@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/PriceWise.Application/PriceWise.Application.csproj" />
+    <Project Path="src/PriceWise.Domain/PriceWise.Domain.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/PriceWise.UnitTests/PriceWise.UnitTests.csproj" />
+  </Folder>
+</Solution>
